@@ -16,7 +16,7 @@
 import setuptools
 
 base_requires = ['jax', 'numpy', 'scipy', 'tree-math']
-data_requires = ['matplotlib', 'seaborn', 'Pillow', 'xarray']
+data_requires = ['matplotlib', 'seaborn', 'Pillow', 'xarray', 'gsutil', 'dask']
 ml_requires = ['dm-haiku', 'einops', 'gin-config']
 tests_requires = ['absl-py', 'pytest', 'pytest-xdist', 'scikit-image']
 
